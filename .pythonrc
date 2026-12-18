@@ -1,0 +1,13 @@
+try:
+    import atexit
+    import os
+    import readline
+
+    history_file = os.path.expanduser("~/.python_history")
+    try:
+        readline.read_history_file(history_file)
+    except FileNotFoundError:
+        pass
+    atexit.register(readline.write_history_file, history_file)
+except ImportError:
+    pass

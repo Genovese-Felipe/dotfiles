@@ -1,0 +1,8 @@
+[color]
+	ui = auto
+
+[alias]
+	st = status --short --branch
+	co = checkout
+	br = branch
+	ci = commit
